@@ -2,15 +2,15 @@
 cask "smuggle" do
   app "Smuggle.app"
 
-  version "0.6.0"
+  version "0.7.0"
 
   on_macos do
     on_intel do
-      sha256 "2235074465d5ef80f5d38b58152bdd16eb3e12e6f651d24c8458e73968539d91"
+      sha256 "141232bbd6408f00e2500e7c82d50f8203f1eb35ea77ed223b3bacbb293b4eb8"
       url "https://github.com/smuggle-dev/smuggle/releases/download/v#{version}/smuggle_#{version}_darwin_amd64.tar.gz"
     end
     on_arm do
-      sha256 "d6e67c79a575ced101871df0a5d3c62575c5d2cd18ea0d97ec4b9a85daad295c"
+      sha256 "9de05ae0582f7ce4ae96a51627e014656ba9d7801234e7027feff629953ff373"
       url "https://github.com/smuggle-dev/smuggle/releases/download/v#{version}/smuggle_#{version}_darwin_arm64.tar.gz"
     end
   end

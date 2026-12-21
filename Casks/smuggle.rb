@@ -6,11 +6,11 @@ cask "smuggle" do
 
   on_macos do
     on_arm do
-      sha256 "cbfc8602925345009ac07a87d97077786e2da95f0361a6bc7549949c510192a1"
+      sha256 "f8d6a77e5c74e91e18a9b707a7f41d87013586347ca89dbe2b7d323e25b67599"
       url "https://github.com/smuggle-dev/smuggle/releases/download/v#{version}/smuggle_#{version}_darwin_arm64.tar.gz"
     end
     on_intel do
-      sha256 "867e169e28e9db9cd75d73f5049f796cd02ae5c073da776574ce77024cab744f"
+      sha256 "5994b36a7706fee7a7eb01e58bf511d2d0cdfabefc84ed107729d8230539cfe7"
       url "https://github.com/smuggle-dev/smuggle/releases/download/v#{version}/smuggle_#{version}_darwin_amd64.tar.gz"
     end
   end

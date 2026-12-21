@@ -2,16 +2,16 @@
 cask "smuggle" do
   app "Smuggle.app"
 
-  version "0.7.0"
+  version "0.8.0"
 
   on_macos do
-    on_intel do
-      sha256 "141232bbd6408f00e2500e7c82d50f8203f1eb35ea77ed223b3bacbb293b4eb8"
-      url "https://github.com/smuggle-dev/smuggle/releases/download/v#{version}/smuggle_#{version}_darwin_amd64.tar.gz"
-    end
     on_arm do
-      sha256 "9de05ae0582f7ce4ae96a51627e014656ba9d7801234e7027feff629953ff373"
+      sha256 "a901f989c854dc475da747aecbbb8c8a2c871e4f34f877e6048ae4833f972ad7"
       url "https://github.com/smuggle-dev/smuggle/releases/download/v#{version}/smuggle_#{version}_darwin_arm64.tar.gz"
+    end
+    on_intel do
+      sha256 "eb93cf339312bde374765fa2764422f4c997eebf8cf7f103a6570353de40678c"
+      url "https://github.com/smuggle-dev/smuggle/releases/download/v#{version}/smuggle_#{version}_darwin_amd64.tar.gz"
     end
   end
 
@@ -22,6 +22,7 @@ cask "smuggle" do
   livecheck do
     skip "Auto-generated on release."
   end
+  depends_on :macos
 
   binary "smuggle"
 
@@ -32,6 +33,5 @@ cask "smuggle" do
     end
   end
 
-  # No zap stanza required
-
+  zap :not_required
 end
